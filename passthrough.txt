@@ -552,3 +552,8 @@
 68.183.204.194            # JellyFin repo                                        - VK
 168.119.134.74            #ion12.ion-net.eu                                      - RÁBA
 168.119.134.83            #ion12.ion-net.eu                                      - RÁBA
+185.183.29.165            # essentracomponents.hu                                - RÁBA
+178.238.222.42            # centrumcomputer.hu                                   - RÁBA
+195.228.254.50            # minicrm.emberkepzes.hu                               - RÁBA
+168.119.134.74            # mtm-gmbh.com                                         - RÁBA
+168.119.134.83            # mtm-gmbh.com                                         - RÁBA
