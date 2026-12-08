@@ -551,3 +551,4 @@
 2.59.170.197              # ncore tracker                                        - VK
 68.183.204.194            # JellyFin repo                                        - VK
 168.119.134.74            #ion12.ion-net.eu                                      - RÁBA
+168.119.134.83            #ion12.ion-net.eu                                      - RÁBA
